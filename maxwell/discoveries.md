@@ -1,1 +1,2 @@
 
+## Maxwell–Boltzmann distribution.
