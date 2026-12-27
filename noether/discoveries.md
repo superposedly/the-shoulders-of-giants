@@ -3,7 +3,7 @@
 ## Physics
 ### Noether's First Theorem
 
-# Noether's Second Theorem
+### Noether's Second Theorem
 
 ## Math
 
